@@ -1,81 +1,27 @@
 # Hi, I'm Ayanda 👋🏽
 
-I'm a junior software developer building my skills in **Python, Java, testing, and cybersecurity**.
+**Junior software developer | Python, Java, test automation, secure coding**
 
-I'm interested in creating reliable software, understanding how systems work, and learning how to build applications with security in mind.
+I build reliable software with testing and security in mind. I'm looking for a junior developer role (QA, backend or security-focused).
 
-## 🔐 What I'm currently focused on
+## 🚀 Featured projects
 
-* Building software with **Python and Java**
-* Learning **cybersecurity and secure software development**
-* Practicing **Test-Driven Development (TDD)** and automated testing
-* Strengthening my understanding of **APIs, databases, and backend development**
-* Building projects that help me grow as a **software developer and cybersecurity practitioner**
+- **[Appointment Booking System](https://github.com/ayandadimpho/Appointment-Booking-System)**: Python booking app built with TDD. Unit, boundary, validation and regression tests using pytest and Coverage.py.
+- **[fulfillflow](https://github.com/ayandadimpho/fulfillflow)**: Java project built with Maven, with a GitHub Actions CI/CD pipeline.
+- **[ai-organiser](https://github.com/ayandadimpho/ai-organiser)**: Streamlit app that turns messy notes into summaries and action items, using Gemini, SQLite and Pydantic validation.
+- **Secure Authentication System**: Python project covering password protection, failed-login handling, account lockout and security logging.
 
-## 🛠️ Technologies & Tools
+## 📚 Currently learning
 
-**Languages**
+- Cybersecurity fundamentals
+- SQL and relational databases
+- API development
+- CI/CD
 
-* Python
-* Java
-* SQL
-* JavaScript / TypeScript
+## 📫 Get in touch
 
-**Testing**
-
-* pytest
-* JUnit
-* Test-Driven Development (TDD)
-
-**Web & APIs**
-
-* REST APIs
-* HTML / CSS
-* React
-* FastAPI
-
-**Tools**
-
-* Git & GitHub
-* Maven
-* Docker
-* GitHub Actions
-* VS Code
-
-**Cybersecurity**
-
-* Authentication & password security
-* Security logging
-* Input validation
-* Secure software development
-
-## 🚀 Featured Projects
-
-### 🔐 Secure Authentication & Password Protection System
-
-A Python security project focused on secure authentication, password protection, failed-login handling, account lockout, security logging, and automated testing.
-
-### 🧪 Appointment Booking System
-
-A Python project built using Test-Driven Development (TDD), with automated tests for input validation, date and time handling, edge cases, and appointment booking logic.
-
-### 💻 AI Mate Buddy
-
-A full-stack application built with React and TypeScript, featuring input validation, server-side API handling, and reusable components.
-
-## 📚 Currently Learning
-
-* Cybersecurity fundamentals and secure software development
-* Software testing and quality assurance
-* Backend development with Python and Java
-* Relational databases and SQL
-* API development and integration
-* CI/CD and developer tooling
-
-## 🤝 Let's Connect
-
-* 💼 [LinkedIn](YOUR-LINKEDIN-URL)
-* 📧 Email: dimphomtolo@gmail.com 
+- LinkedIn: [Ayanda Dimpho Mtolo](https://www.linkedin.com/in/ayanda-dimpho-mtolo-48807a275)
+- Email: dimphomtolo@gmail.com
 
 
 
