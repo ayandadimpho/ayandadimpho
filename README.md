@@ -1,8 +1,8 @@
-# Hi, I'm Ayanda 👋🏽
+# Hi, I'm Ayanda 👋
 
-**Junior software developer | Python, Java, test automation, secure coding**
+I'm a Junior Software Developer building my skills in Java and Python, with an interest in backend development.
 
-I build reliable software with testing and security in mind. I'm looking for a junior developer role (QA, backend or security-focused).
+I enjoy learning by building practical projects, solving problems and improving my understanding of software development.
 
 ## 🚀 Featured projects
 
