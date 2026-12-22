@@ -4,6 +4,14 @@ I'm a Junior Software Developer building my skills in Java and Python, with an i
 
 I enjoy learning by building practical projects, solving problems and improving my understanding of software development.
 
+## Technologies & Tools
+
+- **Languages:** Java, Python
+- **Backend:** Spring Boot, REST APIs
+- **Databases:** PostgreSQL, SQL
+- **Tools:** Git, GitHub, Maven, IntelliJ IDEA, VS Code
+- **Testing:** JUnit, Pytest
+
 ## 🚀 Featured projects
 
 - **[Appointment Booking System](https://github.com/ayandadimpho/Appointment-Booking-System)**: Python booking app built with TDD. Unit, boundary, validation and regression tests using pytest and Coverage.py.
